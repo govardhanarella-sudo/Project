@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Body & Root */
+html, body, #root {
+  width: 100vw;
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+/* Links reset */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons reset */
+button {
+  cursor: pointer;
+  outline: none;
+  border: none;
+}
+
+/* Main Container */
+.main-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbar optional styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff5722;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e64a19;
+}
+
+/* Section Titles (Home / Pages) */
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  margin: 40px 0 20px;
+  color: #ff5722;
+}
+
+/* Default card hover effect */
+.card, .category-card, .veg-card, .nonveg-card, .milk-card {
+  transition: 0.3s;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+.card:hover, .category-card:hover, .veg-card:hover, .nonveg-card:hover, .milk-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* Responsive container helpers */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.grid-container {
+  display: grid;
+  gap: 25px;
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* Hero text alignment */
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* Add-to-cart button default style */
+.add-btn {
+  width: 100%;
+  padding: 8px 12px;
+  background: #ff5722;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #e64a19;
+}

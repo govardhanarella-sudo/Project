@@ -1,0 +1,110 @@
+/* ===========================
+   Page Container
+=========================== */
+.order-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff, #e6f0ff);
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+/* Card */
+.order-container .order-card {
+  background-color: #ffffff;
+  padding: 35px 30px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* Headings */
+.order-container h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 30px;
+}
+
+.order-container h3 {
+  text-align: right;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+/* Order Items */
+.order-container .order-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Payment Section */
+.order-container .payment-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* Payment Buttons */
+.order-container .payment-section button {
+  padding: 12px 24px;
+  margin: 6px 8px 10px 0;
+  border: none;
+  border-radius: 10px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.order-container .payment-section button:hover {
+  background: linear-gradient(135deg, hsl(188,71%,56%), hsl(286,51%,44%));
+}
+
+.order-container .payment-section button.selected {
+  background-color: #28a745;
+}
+
+/* Place Order */
+.order-container .place-order-btn {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  border-radius: 12px;
+  background-color: #28a745;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+.order-container .place-order-btn:hover {
+  background-color: #218838;
+}
+
+/* QR Code */
+.order-container .qr-code-container {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 15px;
+  border: 2px dashed black;
+  background-color: #f0f8ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.order-container .qr-code-container p {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #007bff;
+}
+
+/* Success */
+.order-container .success-message {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #28a745;
+  text-align: center;
+}

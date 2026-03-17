@@ -1,0 +1,71 @@
+/* src/Pages/MilkProducts.css */
+
+.milk-container {
+  padding: 30px;
+  background-color: #f3faff;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.milk-title {
+  font-size: 30px;
+  margin-bottom: 25px;
+  color: #1565c0;
+}
+
+.milk-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.milk-card {
+  background: white;
+  width: 220px;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.milk-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.milk-card h3 {
+  margin: 10px 0 5px;
+}
+
+.milk-card p {
+  font-weight: bold;
+  color: #444;
+}
+
+/* Add to Cart Button */
+.add-btn {
+  width: 100%;
+  padding: 10px 0;
+  background-color: #ff5722;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.add-btn:hover {
+  background-color: #e64a19;
+  transform: translateY(-2px);
+}
+
+.milk-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
